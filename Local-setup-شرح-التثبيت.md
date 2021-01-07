@@ -31,6 +31,9 @@ https://git-scm.com/download
 شرح تثبيت البرنامج 
 https://www.youtube.com/watch?v=qdwWe9COT9k
 
+سلسلة دروس ننصح بها 
+https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF
+
 3- محررات اكواد مفيده 
 
 محرر الاكواد الجميل والخفيف Visual Studio Code
